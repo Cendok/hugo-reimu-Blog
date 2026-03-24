@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Markdown on Reimu's Hugo Blog</title><link>https://d-sketon.github.io/hugo-theme-reimu/tags/markdown/</link><description>Recent content from Reimu's Hugo Blog</description><generator>Hugo</generator><language>zh-CN</language><managingEditor>jackqiu278@gmail.com (D-Sketon)</managingEditor><webMaster>jackqiu278@gmail.com (D-Sketon)</webMaster><copyright>本博客所有文章除特别声明外，均采用 BY-NC-SA 许可协议。转载请注明出处！</copyright><lastBuildDate>Thu, 09 Jun 2022 20:12:54 +0800</lastBuildDate><atom:link href="https://d-sketon.github.io/hugo-theme-reimu/tags/markdown/index.xml" rel="self" type="application/rss+xml"/><item><title>Markdown 基本元素</title><link>https://d-sketon.github.io/hugo-theme-reimu/post/main/</link><pubDate>Thu, 09 Jun 2022 20:12:54 +0800</pubDate><author>jackqiu278@gmail.com (D-Sketon)</author><guid>https://d-sketon.github.io/hugo-theme-reimu/post/main/</guid><description>
+<![CDATA[<h1>Markdown 基本元素</h1><p>作者：D-Sketon（jackqiu278@gmail.com）</p>
+        
+          这是一篇全面展示 Markdown 基本语法元素的测试文章，包含标题、强调、列表、表格、代码块、数学公式、流程图等各种常用格式，以及 Hugo 主题的自定义短代码功能演示。
+        
+        <hr><p>本文2022-06-09首发于<a href='https://d-sketon.github.io/hugo-theme-reimu/'>Reimu's Hugo Blog</a>，最后修改于2022-06-09</p>]]></description><category>test</category></item><item><title>日本語テスト</title><link>https://d-sketon.github.io/hugo-theme-reimu/post/japanese/</link><pubDate>Thu, 09 Jun 2022 20:12:53 +0800</pubDate><author>jackqiu278@gmail.com (D-Sketon)</author><guid>https://d-sketon.github.io/hugo-theme-reimu/post/japanese/</guid><description>
+<![CDATA[<h1>日本語テスト</h1><p>作者：D-Sketon（jackqiu278@gmail.com）</p>
+        
+          これは日本語テストの投稿です。
+        
+        <hr><p>本文2022-06-09首发于<a href='https://d-sketon.github.io/hugo-theme-reimu/'>Reimu's Hugo Blog</a>，最后修改于2022-06-09</p>]]></description><category>test</category></item></channel></rss>
